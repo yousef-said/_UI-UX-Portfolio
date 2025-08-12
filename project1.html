@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio Navbar with Projects Panel</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Open Sans', sans-serif;
+      background-color: #fff;
+    }
+
+    header {
+      border-bottom: 1px solid #eee;
+      padding: 20px 0;
+      position: sticky;
+      top: 0;
+      background: #fff;
+      z-index: 1000;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo img {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      transition: box-shadow 0.3s ease;
+    }
+
+    .logo img:hover {
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 30px;
+      margin-left: auto;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #111;
+      font-weight: 500;
+      position: relative;
+      transition: color 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #81D742;
+    }
+
+    .more-icon {
+      cursor: pointer;
+      font-size: 24px;
+      display: flex;
+      align-items: center;
+      margin-left: 20px;
+    }
+
+    .more-projects {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: auto;
+      background: #fff;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      padding: 40px 80px;
+      display: none;
+      z-index: 9999;
+    }
+
+    .more-projects-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .more-projects-header h2 {
+      font-weight: normal;
+      font-size: 24px;
+    }
+
+    .close-btn {
+      font-size: 28px;
+      cursor: pointer;
+    }
+
+    .projects-grid {
+      display: flex;
+      justify-content: start;
+      gap: 40px;
+      margin-top: 30px;
+      flex-wrap: wrap;
+    }
+
+    .project {
+      text-align: center;
+      max-width: 160px;
+    }
+
+    .project img {
+      width: 100%;
+      border-radius: 6px;
+    }
+
+    .project h4 {
+      margin-top: 10px;
+      font-size: 16px;
+    }
+
+    .project p {
+      color: gray;
+      font-size: 14px;
+      margin-top: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <div class="logo">
+        <a href="#"><img src="Logo.png" alt="Logo" /></a>
+      </div>
+
+      <nav>
+        <ul>
+          <li><a href="#work">WORK</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#contact">CONTACT</a></li>
+        </ul>
+      </nav>
+
+      <!-- More Icon -->
+      <div class="more-icon" onclick="openProjectsPanel()">☰</div>
+    </div>
+
+    <body>
+      <!-- Header -->
+      <!-- (يبقى زي ما هو عندك) -->
+    
+      <!-- Hero Section -->
+      <section style="padding: 80px 40px; background: #f9f9f9; text-align: center;">
+        <h1 style="font-size: 48px; margin-bottom: 20px;">Coffee Beans App</h1>
+        <p style="font-size: 20px; color: #666;">Short catchy one-liner about the project goes here</p>
+      </section>
+    
+      <!-- Problem, Solution, Tools, Role -->
+      <section style="padding: 60px 40px; max-width: 1000px; margin: auto;">
+        <div style="margin-bottom: 40px;">
+          <h2>Problem</h2>
+          <p>Describe the problem the project is trying to solve.</p>
+        </div>
+        <div style="margin-bottom: 40px;">
+          <h2>Solution</h2>
+          <p>Explain your approach or what you built to solve the problem.</p>
+        </div>
+        <div style="margin-bottom: 40px;">
+          <h2>Tools</h2>
+          <p>List the tools used (e.g., Figma, HTML/CSS, React, Photoshop, etc.).</p>
+        </div>
+        <div>
+          <h2>Role</h2>
+          <p>Clarify your role in the project (e.g., UX Designer, Frontend Developer...)</p>
+        </div>
+      </section>
+    
+ <!-- Screenshots Section -->
+<section style="padding: 60px 40px; background: #f0f0f0;">
+  <h2 style="text-align: center; margin-bottom: 40px;">Project Screens</h2>
+  <div style="display: flex; flex-wrap: wrap; gap: 40px; justify-content: center; align-items: flex-start;">
+    
+    <div style="flex: 1 1 45%; max-width: 30%;">
+      <img src="Onboarding1.png" alt="Screenshot 1" style="width: 100%; height: auto; border-radius: 8px;" />
+    </div>
+    
+    <div style="flex: 1 1 45%; max-width: 30%;">
+      <img src="Onboarding2.png" alt="Screenshot 2" style="width: 100%; height: auto; border-radius: 8px;" />
+    </div>
+    
+    <div style="flex: 1 1 45%; max-width: 30%;">
+      <img src="get start it.png" alt="Screenshot 3" style="width: 100%; height: auto; border-radius: 8px;" />
+    </div>
+    
+    <div style="flex: 1 1 45%; max-width: 30%;">
+      <img src="Login.png" alt="Screenshot 4" style="width: 100%; height: auto; border-radius: 8px;" />
+    </div>
+
+  </div>
+</section>
+
+    
+      <!-- Colors Used Section -->
+      <section style="padding: 60px 40px; text-align: center;">
+        <h2>Colors Used</h2>
+        <div style="margin-top: 30px; display: flex; justify-content: center; gap: 20px; flex-wrap: wrap;">
+          
+          <div style="display: flex; flex-direction: column; align-items: center;">
+            <div style="width: 80px; height: 80px; background: #0C7751; border-radius: 8px; border: 1px solid #ccc;"></div>
+            <span style="margin-top: 8px; font-size: 14px;">#0C7751</span>
+          </div>
+      
+          <div style="display: flex; flex-direction: column; align-items: center;">
+            <div style="width: 80px; height: 80px; background: #2D3633; border-radius: 8px; border: 1px solid #ccc;"></div>
+            <span style="margin-top: 8px; font-size: 14px;">#2D3633</span>
+          </div>
+      
+          <div style="display: flex; flex-direction: column; align-items: center;">
+            <div style="width: 80px; height: 80px; background: #f3f3f3; border-radius: 8px; border: 1px solid #ccc;"></div>
+            <span style="margin-top: 8px; font-size: 14px;">#f3f3f3</span>
+          </div>
+      
+          <div style="display: flex; flex-direction: column; align-items: center;">
+            <div style="width: 80px; height: 80px; background: #C5C5C5; border-radius: 8px; border: 1px solid #ccc;"></div>
+            <span style="margin-top: 8px; font-size: 14px;">#C5C5C5</span>
+          </div>
+      
+          <div style="display: flex; flex-direction: column; align-items: center;">
+            <div style="width: 80px; height: 80px; background: #CFCFCF; border-radius: 8px; border: 1px solid #ccc;"></div>
+            <span style="margin-top: 8px; font-size: 14px;">#CFCFCF</span>
+          </div>
+      
+          <div style="display: flex; flex-direction: column; align-items: center;">
+            <div style="width: 80px; height: 80px; background: #858585; border-radius: 8px; border: 1px solid #ccc;"></div>
+            <span style="margin-top: 8px; font-size: 14px;">#858585</span>
+          </div>
+      
+        </div>
+      </section>
+      
+    
+      <!-- Prototype Section -->
+      <section style="padding: 60px 40px; text-align: center; background: #f9f9f9;">
+        <h2>Interactive Prototype</h2>
+        <p style="margin-top: 20px; color: #555;">You can try the prototype below:</p>
+        <div style="margin-top: 30px;">
+          <!-- Replace the src below with your real prototype (like Figma embed or link to another page) -->
+          <iframe 
+            src="https://www.figma.com/embed?embed_host=share&url=https://www.figma.com/proto/your-prototype-link"
+            allowfullscreen 
+            style="width: 100%; height: 500px; border: none; border-radius: 8px;">
+          </iframe>
+        </div>
+      </section>
+    
+      <!-- Scripts -->
+      <!-- (نفس السكربتات اللي عندك تحت، يفضل تفضل موجودة كما هي) -->
+    </body>
+    
+  </header>
+
+  <!-- More Projects Panel -->
+  <div id="moreProjects" class="more-projects">
+    <div class="more-projects-header">
+      <h2>More selected projects</h2>
+      <span class="close-btn" onclick="toggleProjects()">✕</span>
+    </div>
+    <div class="projects-grid">
+      <div class="project">
+        <img src="Onboarding2.png" alt="Project 1" />
+        <h4>Web and Print</h4>
+        <p>Visual Design</p>
+      </div>
+      <div class="project">
+        <img src="project2.png" alt="Project 2" />
+        <h4>A Social Art Community</h4>
+        <p>UX</p>
+      </div>
+      <div class="project">
+        <img src="project3.png" alt="Project 3" />
+        <h4>Art Direction</h4>
+        <p>Advertising</p>
+      </div>
+      <div class="project">
+        <img src="project4.png" alt="Project 4" />
+        <h4>Lonely Planet</h4>
+        <p>UX / UI</p>
+      </div>
+      <div class="project">
+        <img src="project5.png" alt="Project 5" />
+        <h4>Taskly</h4>
+        <p>UX / UI</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script>
+    function openProjectsPanel() {
+      document.getElementById("moreProjects").style.display = "block";
+    }
+
+    function toggleProjects() {
+      const panel = document.getElementById("moreProjects");
+      panel.style.display = panel.style.display === "block" ? "none" : "block";
+    }
+
+    // Close panel when clicking outside
+    window.addEventListener("click", function (e) {
+      const panel = document.getElementById("moreProjects");
+      const icon = document.querySelector(".more-icon");
+      if (!panel.contains(e.target) && !icon.contains(e.target)) {
+        panel.style.display = "none";
+      }
+    });
+  </script>
+
+</body>
+</html>
